@@ -1,0 +1,36 @@
+skill_id,skill,category,level,prerequisite,career_goal,description
+1,Python,Programming,Beginner,None,Data Scientist,Python fundamentals for programming and data analysis
+2,NumPy,Data Science,Beginner,Python,Data Scientist,Numerical computing and array operations
+3,Pandas,Data Science,Beginner,Python,Data Scientist,Data manipulation and analysis using Pandas
+4,Matplotlib,Data Visualization,Beginner,Python,Data Scientist,Creating charts and visualizations
+5,Statistics,Mathematics,Intermediate,None,Data Scientist,Statistical concepts used in data analysis
+6,SQL,Database,Beginner,None,Data Scientist,Querying and analyzing relational databases
+7,Machine Learning,AI/ML,Intermediate,"Python, Statistics",Data Scientist,Machine learning fundamentals
+8,Scikit-learn,AI/ML,Intermediate,"Python, Machine Learning",Data Scientist,Building machine learning models
+9,Data Visualization,Data Visualization,Intermediate,"Pandas, Matplotlib",Data Scientist,Communicating insights through visualizations
+10,Feature Engineering,Machine Learning,Intermediate,"Pandas, Machine Learning",Data Scientist,Preparing meaningful features for ML models
+11,Python,Programming,Beginner,None,AI Engineer,Python programming fundamentals
+12,NumPy,AI/ML,Beginner,Python,AI Engineer,Numerical computing with Python
+13,Machine Learning,AI/ML,Intermediate,"Python, Statistics",AI Engineer,Machine learning fundamentals
+14,Deep Learning,AI/ML,Advanced,Machine Learning,AI Engineer,Neural networks and deep learning
+15,TensorFlow,AI/ML,Advanced,"Python, Deep Learning",AI Engineer,Deep learning using TensorFlow
+16,Computer Vision,AI/ML,Advanced,"Python, Deep Learning",AI Engineer,Image and video understanding
+17,Natural Language Processing,AI/ML,Advanced,"Python, Machine Learning",AI Engineer,Processing and understanding human language
+18,Excel,Data Analysis,Beginner,None,Data Analyst,Spreadsheet-based data analysis
+19,SQL,Database,Beginner,None,Data Analyst,Database querying and analysis
+20,Python,Programming,Beginner,None,Data Analyst,Python for data analysis
+21,Pandas,Data Analysis,Beginner,Python,Data Analyst,Data cleaning and manipulation
+22,Statistics,Mathematics,Intermediate,None,Data Analyst,Statistical analysis for decision making
+23,Power BI,Data Visualization,Intermediate,"Excel, SQL",Data Analyst,Business intelligence and dashboard creation
+24,Data Visualization,Data Visualization,Intermediate,Pandas,Data Analyst,Presenting data insights visually
+25,HTML,Web Development,Beginner,None,Web Developer,Structure of web pages
+26,CSS,Web Development,Beginner,HTML,Web Developer,Styling web pages
+27,JavaScript,Programming,Beginner,"HTML, CSS",Web Developer,Interactive web development
+28,Git,Development Tools,Beginner,None,Web Developer,Version control fundamentals
+29,React,Web Development,Intermediate,JavaScript,Web Developer,Building modern frontend applications
+30,Node.js,Web Development,Intermediate,JavaScript,Web Developer,Backend development with JavaScript
+31,Linear Algebra,Mathematics,Intermediate,None,AI Engineer,Mathematical foundations for AI
+32,Probability,Mathematics,Intermediate,None,AI Engineer,Probability concepts used in machine learning
+33,PyTorch,AI/ML,Advanced,"Python, Deep Learning",AI Engineer,Deep learning framework
+34,Generative AI,AI/ML,Advanced,"Python, Machine Learning",AI Engineer,Generative artificial intelligence concepts
+35,Prompt Engineering,Generative AI,Intermediate,Python,AI Engineer,Designing effective prompts for AI systems

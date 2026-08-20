@@ -1,5 +1,7 @@
 # 🎓 EduSkill: AI-Powered Career Pathway Platform
 
+🚀 **Live Deployment Link:** [eduskill-xgcmlcmo6myv6936jfo4vr.streamlit.app](https://eduskill-xgcmlcmo6myv6936jfo4vr.streamlit.app/)
+
 EduSkill is an interactive EdTech platform built with Streamlit that helps students discover, track, and complete personalized skill paths to achieve their career goals. Equipped with a custom-engineered, pure-Python recommendation engine, the platform bridges the gap between student aspirations and curriculum planning.
 
 ---
